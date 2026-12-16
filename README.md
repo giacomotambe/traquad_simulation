@@ -141,8 +141,8 @@ Lanciare il comando ``` ros2 launch mulinex_ignition_py rosbag_rec.launch.py ```
 ## CONNETTERSI AL ROBOT FISICO:
 Su un nuovo terminale, ti connetti al robot: 
 - apri il docker
-- ```ssh mulsbc@100.100.100.3```  --> password: 123456
-- ```sudo su``` --> password 123456
+- ```ssh mulsbc@100.100.100.3```
+- ```sudo su```
 - ```cd mulinex_ws/```
 - ```source install/setup.bash```
 - ```export ROS_DOMAIN_ID=1```
